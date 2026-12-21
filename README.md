@@ -10,27 +10,42 @@ SQL · Python (pandas) · dashboards · Google Data Analytics certified · open 
 
 ---
 
-## Featured case study — Online Retail II: Customer Value & Revenue
+## Case studies
 
-End-to-end analysis of **1,067,371** UK online-retail transactions: data cleaning, RFM customer segmentation, cohort retention, seasonality and revenue leakage.
+| Project | Question | Live page | Code |
+|---|---|---|---|
+| **Online Retail II** | Which customers drive revenue, and where does it leak? | [Dashboard](https://rmportfolio.co.uk/case-studies/online-retail-ii.html) | [Repo](https://github.com/robertmaszkiewski/online-retail-ii-analysis) · [Kaggle](https://www.kaggle.com/code/robertmaszkiewski/online-retail-ii-customer-value-revenue-analysis) |
+| **UK Crime** | Where is crime highest per head, and how is it resolved? | [Dashboard](https://rmportfolio.co.uk/case-studies/uk-crime.html) | [Repo](https://github.com/robertmaszkiewski/uk-crime-analysis) · [Kaggle](https://www.kaggle.com/code/robertmaszkiewski/uk-crime) |
+| **Climate** | How fast is it warming, where, and what else moves with it? | [Part one](https://rmportfolio.co.uk/case-studies/climate.html) · [Part two](https://rmportfolio.co.uk/case-studies/climate-forests-carbon.html) | [Repo](https://github.com/robertmaszkiewski/climate-analysis) |
+| **Cancer trends** | Is cancer getting deadlier, or is the population getting older? | [Dashboard](https://rmportfolio.co.uk/case-studies/cancer.html) | [Repo](https://github.com/robertmaszkiewski/global-cancer-trends-analysis) |
 
-- **£19.6M** product revenue analysed; **£18.2M** net after returns
-- **Champions ≈ 25% of customers but 69% of revenue** (RFM segmentation)
-- **~7%** of revenue lost to returns — quantified and addressable
-- Caught a data trap most people miss: two source sheets overlap in Dec 2010 (double-counts ~£0.5M) — de-duplicated and fully documented
+All pages are interactive and bilingual (English / Polish).
 
-Live dashboard → https://rmportfolio.co.uk/case-studies/online-retail-ii.html
-Kaggle notebook → https://www.kaggle.com/code/robertmaszkiewski/online-retail-ii-customer-value-revenue-analysis
-Code → https://github.com/robertmaszkiewski/rmportfolio
+### Online Retail II: customer value and revenue
+- **1,067,371** transactions cleaned; **£19.6M** product revenue, **£18.2M** net after returns
+- About a quarter of identified customers ("Champions") bring in **69%** of the revenue from identified customers
+- Returns equal **7.4%** of product revenue
+- Caught a data trap: two source sheets overlap in December 2010 and would double-count about £0.5M
 
-**Tools:** Python · pandas · SQL (DuckDB, window functions) · matplotlib · Chart.js
+### UK Crime: where, what and how it is resolved
+- **6.6 million** recorded offences in England & Wales, mapped per head of population
+- Only **8.6%** end in a charge
+- Cheaper areas tend to have more crime, but the usual correlation gets the sign wrong because of London outliers (Pearson +0.18, Spearman −0.28)
+- Part two covers convictions by nationality 2020–2025 from Ministry of Justice data released in December 2026, including what those figures cannot say
+
+### Climate: the temperature record, forests, ice, sea level, net zero
+- Five independent temperature records and **194** countries and territories, built from raw files with checksums
+- Claims are stated with the result that would refute them; correlations are checked against a control that makes no sense on purpose
+- Fitted on 1850–1990 only, CO₂ predicts 1991–2025 with an average miss of **0.14 °C**; a straight line misses by 0.50 °C
+- I found and corrected an error in my own first version, and the page says so
+
+### Cancer trends: the number went up, the danger went down
+- WHO mortality records from 1968 on, across three revisions of disease codes
+- The UK crude death rate barely moved between 1999 and 2023, while the age-standardised rate for stomach cancer fell **87%** from 1968
+- Recovered a 19-year gap in the data (1980–1998) that a first version had bridged with a straight line
 
 ---
 
-## Currently working on
-
-- **UK Crime analysis** — next case study (mapping, trends, hotspots).
-
 ## Skills
 
-Data cleaning & validation · Exploratory data analysis · SQL · Python (pandas, numpy) · RFM segmentation · Cohort & retention analysis · Data visualisation · Spreadsheets / Excel
+SQL (DuckDB, window functions) · Python (pandas, numpy) · data cleaning and validation · exploratory analysis · RFM segmentation · cohort and retention analysis · per-capita and age-standardised rates · data visualisation (Chart.js, Leaflet maps, matplotlib) · spreadsheets / Excel
