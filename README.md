@@ -16,8 +16,8 @@ SQL · Python (pandas) · dashboards · Google Data Analytics certified · open 
 |---|---|---|---|
 | **Online Retail II** | Which customers drive revenue, and where does it leak? | [Dashboard](https://rmportfolio.co.uk/case-studies/online-retail-ii.html) | [Repo](https://github.com/robertmaszkiewski/online-retail-ii-analysis) · [Kaggle](https://www.kaggle.com/code/robertmaszkiewski/online-retail-ii-customer-value-revenue-analysis) |
 | **UK Crime** | Where is crime highest per head, and how is it resolved? | [Dashboard](https://rmportfolio.co.uk/case-studies/uk-crime.html) | [Repo](https://github.com/robertmaszkiewski/uk-crime-analysis) · [Kaggle](https://www.kaggle.com/code/robertmaszkiewski/uk-crime) |
-| **Climate** | How fast is it warming, where, and what else moves with it? | [Part one](https://rmportfolio.co.uk/case-studies/climate.html) · [Part two](https://rmportfolio.co.uk/case-studies/climate-forests-carbon.html) | [Repo](https://github.com/robertmaszkiewski/climate-analysis) |
-| **Cancer trends** | Is cancer getting deadlier, or is the population getting older? | [Dashboard](https://rmportfolio.co.uk/case-studies/cancer.html) | [Repo](https://github.com/robertmaszkiewski/global-cancer-trends-analysis) |
+| **Climate** | How fast is it warming, where, and what else moves with it? | [Part one](https://rmportfolio.co.uk/case-studies/climate.html) · [Part two](https://rmportfolio.co.uk/case-studies/climate-forests-carbon.html) | [Repo](https://github.com/robertmaszkiewski/climate-analysis) · [Kaggle](https://www.kaggle.com/code/robertmaszkiewski/climate-7-claims-vs-raw-temperature-records) |
+| **Cancer trends** | Is cancer getting deadlier, or is the population getting older? | [Dashboard](https://rmportfolio.co.uk/case-studies/cancer.html) | [Repo](https://github.com/robertmaszkiewski/global-cancer-trends-analysis) · [Kaggle](https://www.kaggle.com/code/robertmaszkiewski/cancer-the-number-went-up-did-the-danger) |
 
 All pages are interactive and bilingual (English / Polish).
 
@@ -41,7 +41,7 @@ All pages are interactive and bilingual (English / Polish).
 
 ### Cancer trends: the number went up, the danger went down
 - WHO mortality records from 1968 on, across three revisions of disease codes
-- The UK crude death rate barely moved between 1999 and 2023, while the age-standardised rate for stomach cancer fell **87%** from 1968
+- On the same 19 cancers, UK deaths rose **9%** between 1999 and 2023 while the age-standardised rate fell **27%**; the rate for stomach cancer is down **87%** since 1968
 - Recovered a 19-year gap in the data (1980–1998) that a first version had bridged with a straight line
 
 ---
