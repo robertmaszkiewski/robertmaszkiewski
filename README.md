@@ -28,9 +28,9 @@ All pages are interactive and bilingual (English / Polish).
 - Caught a data trap: two source sheets overlap in December 2010 and would double-count about £0.5M
 
 ### UK Crime: where, what and how it is resolved
-- **6.6 million** recorded offences in England & Wales, mapped per head of population
-- Only **8.6%** end in a charge
-- Cheaper areas tend to have more crime, but the usual correlation gets the sign wrong because of London outliers (Pearson +0.18, Spearman −0.28)
+- **7.0 million** recorded offences in England & Wales in the year to March 2026; all except fraud mapped per head of population
+- So far only **9.3%** have ended in a charge
+- Cheaper areas tend to have more crime, but the usual correlation gets the sign wrong because of London outliers (Pearson +0.14, Spearman −0.31)
 - Part two covers convictions by nationality 2020–2025 from Ministry of Justice data released in December 2026, including what those figures cannot say
 
 ### Climate: the temperature record, forests, ice, sea level, net zero
