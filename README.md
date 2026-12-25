@@ -22,21 +22,21 @@ SQL · Python (pandas) · dashboards · Google Data Analytics certified · open 
 All pages are interactive and bilingual (English / Polish).
 
 ### Online Retail II: customer value and revenue
-- **1,067,371** transactions cleaned; **£19.6M** product revenue, **£18.2M** net after returns
+- **1,067,371** invoice lines cleaned; **£19.6M** product revenue, **£18.9M** net after returns
 - About a quarter of identified customers ("Champions") bring in **69%** of the revenue from identified customers
-- Returns equal **7.4%** of product revenue
-- Caught a data trap: two source sheets overlap in December 2010 and would double-count about £0.5M
+- Returns equal **3.6%** of product revenue; my first version said 7.4% because it counted fees and manual corrections as returns
+- Caught a data trap: two source sheets overlap in December 2010 and would double-count about £0.44M
 
 ### UK Crime: where, what and how it is resolved
-- **7.0 million** recorded offences in England & Wales in the year to March 2026; all except fraud mapped per head of population
-- So far only **9.3%** have ended in a charge
+- **7.0 million** offence records from England & Wales for the year to March 2026; all except fraud mapped per head of population
+- So far only **9.3%** of the crimes outside fraud have ended in a charge
 - Cheaper areas tend to have more crime, but the usual correlation gets the sign wrong because of London outliers (Pearson +0.14, Spearman −0.31)
 - Part two covers convictions by nationality 2020–2025 from Ministry of Justice data released in December 2026, including what those figures cannot say
 
 ### Climate: the temperature record, forests, ice, sea level, net zero
-- Five independent temperature records and **194** countries and territories, built from raw files with checksums
+- Five temperature records from five teams and **194** countries and territories, built from raw files with checksums
 - Claims are stated with the result that would refute them; correlations are checked against a control that makes no sense on purpose
-- Fitted on 1850–1990 only, CO₂ predicts 1991–2025 with an average miss of **0.14 °C**; a straight line misses by 0.50 °C
+- Fitted on 1850–1990 only, CO₂ predicts 1991–2025 with an average miss of **0.15 °C**; a straight line misses by 0.50 °C
 - I found and corrected an error in my own first version, and the page says so
 
 ### Cancer trends: the number went up, the danger went down
